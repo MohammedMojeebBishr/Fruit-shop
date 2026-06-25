@@ -1,54 +1,62 @@
 # 🍓 Fruit Store Website
 
-موقع متجر إلكتروني لبيع الفواكه الطازجة بتصميم عصري وواجهة سهلة الاستخدام.
+A modern online fruit store designed to offer fresh fruits through an attractive and user-friendly shopping experience.
 
 ---
 
-## 📌 نبذة عن المشروع
-هذا المشروع عبارة عن **متجر فواكه إلكتروني** تم تصميمه وبرمجته لعرض الفواكه بشكل احترافي مع واجهة مستخدم جذابة وسهلة التصفح.
+## 📌 Project Overview
 
-يهدف الموقع إلى:
-- عرض الفواكه بشكل منظم
-- تسهيل عملية تصفح المنتجات
-- تحسين تجربة المستخدم
-- تصميم متجاوب مع جميع الأجهزة
+This project is an **E-Commerce Fruit Store Website** designed and developed to showcase fresh fruits professionally with a clean, modern, and easy-to-navigate interface.
 
----
+The website aims to:
 
-## 💻 التقنيات المستخدمة
-- HTML
-- CSS
-- JavaScript
+* Display fruit products in an organized manner
+* Simplify product browsing and navigation
+* Enhance the overall user experience
+* Provide a fully responsive design across all devices
 
 ---
 
-## 🎨 المميزات
-- تصميم عصري وأنيق
-- واجهة سهلة الاستخدام
-- عرض الفواكه بشكل مرتب
-- متوافق مع الجوال والكمبيوتر
-- سرعة في الأداء
+## 💻 Technologies Used
+
+* HTML
+* CSS
+* JavaScript
 
 ---
 
-## 🍉 أنواع المنتجات
-- فواكه طازجة
-- فواكه موسمية
-- فواكه مستوردة
-- سلال فواكه
+## 🎨 Key Features
+
+* Modern and elegant design
+* User-friendly interface
+* Well-organized product display
+* Fully responsive for mobile and desktop devices
+* Fast and smooth performance
 
 ---
 
-## 👨‍💻 البرمجة والتصميم
-**محمد مجيب بشر**
+## 🍉 Product Categories
+
+* Fresh Fruits
+* Seasonal Fruits
+* Imported Fruits
+* Fruit Baskets
 
 ---
 
-## 📞 التواصل
-- 967+ 772062777
-- 967+ 782807337
+## 👨‍💻 Design & Development
+
+**Mohammed Mujeeb Bishr**
 
 ---
 
-## 🚀 ملاحظات
-قم بالنقر مرتين على ملف index.html لتشغيل المشروع.
+## 📞 Contact Information
+
+* +967 772062777
+* +967 782807337
+
+---
+
+## 🚀 Notes
+
+Double-click the **index.html** file to run the project locally.
